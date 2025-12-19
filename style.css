@@ -1,0 +1,9 @@
+dt.toggle_title:not(:first-child) {
+    border-bottom: 1px solid #000 !important;
+}
+dt.toggle_title.togle-bg.selected + .toggle_ans {
+    border-bottom: 1px solid #000;
+}
+dt.toggle_title:not(.selected){
+    border-bottom:1px solid #000 !important;
+}
